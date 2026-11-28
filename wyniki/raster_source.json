@@ -1,0 +1,11 @@
+{
+  "mean_ndvi": 0.5519915223121643,
+  "city_mean_ndvi_covered_area": 0.4956318482870664,
+  "valid_pixel_count": 3321193,
+  "district_count": 29,
+  "districts_with_ndvi": 23,
+  "source_label": "Pliki TIFF dostarczone w ćwiczeniu",
+  "ndvi_map": "mapa_ndvi.png",
+  "district_map": "dzielnice_ndvi_i_pokrycie.png",
+  "district_csv": "statystyki_ndvi_dzielnice.csv"
+}

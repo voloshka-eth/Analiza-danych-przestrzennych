@@ -1,0 +1,10 @@
+# Python, Jupyter, Streamlit
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+# Keep supplied GeoTIFFs and calculated results under version control for this lab.
